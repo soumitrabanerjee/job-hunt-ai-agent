@@ -1,0 +1,74 @@
+{
+  "name": "Soumitra Banerjee",
+  "title": "Data Engineer II",
+  "location": "Bangalore, India",
+  "email": "iam.soumitrab@gmail.com",
+  "phone": "+91 7003190619",
+  "linkedin": "linkedin.com/in/soumitra-banerjee",
+  "github": "soumitrabanerjee.github.io",
+  "portfolio": "piplex.in",
+  "summary": "Data Engineer II with 5.5+ years building large-scale data pipelines in financial services and cloud-native environments. Deep expertise in Spark, Databricks, Scala, and GCP with a track record of automating batch workflows, optimising cluster performance, and securing data infrastructure at American Express. Building PiPlex — a live SaaS product for AI-powered pipeline debugging using RAG and pgvector. Seeking a Senior / Staff Data Engineer or Data Platform role.",
+  "experience_years": 5.5,
+  "target_roles": ["Senior Data Engineer", "Staff Data Engineer", "Data Platform Engineer", "Data Engineer"],
+  "skills": {
+    "cloud": ["GCP", "BigQuery", "Cloud SQL", "Dataproc", "Composer", "Pub-Sub"],
+    "big_data": ["Databricks", "Apache Spark", "Apache Kafka", "Apache Airflow", "Hadoop", "Hive", "Impala"],
+    "programming": ["Scala", "Java", "Python", "SQL", "Shell Script"],
+    "data_ai": ["RAG Pipelines", "pgvector", "Vector Databases", "sentence-transformers", "Prompt Engineering"],
+    "infrastructure": ["Docker", "HashiCorp Vault", "PostgreSQL", "Redis", "Linux/UNIX"]
+  },
+  "all_skills_flat": [
+    "GCP", "BigQuery", "Cloud SQL", "Dataproc", "Composer", "Pub-Sub",
+    "Databricks", "Apache Spark", "Apache Kafka", "Apache Airflow", "Hadoop", "Hive", "Impala",
+    "Scala", "Java", "Python", "SQL", "Shell Script",
+    "RAG Pipelines", "pgvector", "Vector Databases", "sentence-transformers", "Prompt Engineering",
+    "Docker", "HashiCorp Vault", "PostgreSQL", "Redis", "Linux/UNIX",
+    "PySpark", "Spark optimization", "data pipelines", "ETL", "microservices", "FastAPI",
+    "unit testing", "REST API", "HDFS"
+  ],
+  "experience": [
+    {
+      "company": "American Express",
+      "title": "Software Engineer II — Data Engineering",
+      "location": "Bangalore, India",
+      "duration": "Sep 2022 – Present",
+      "highlights": [
+        "Built VPP auth decline analytics pipeline across 17 global markets (Oracle → Spark → HDFS → GCS → PySpark → BigQuery)",
+        "Led Spark 2 → Spark 3 migration for critical financial pipelines",
+        "Architected hybrid GCP–on-premise data transfer layer",
+        "Designed reusable Spark DataFrame unit-testing framework",
+        "Reconstructed PreAuth, Auth, and Settlement pipelines — reduced errors by 10%, improved processing time by 30%",
+        "Delivered end-to-end Accounts Payable batch processing pipeline handling 100–150 files daily — 150M USD daily virtual card",
+        "Spark cluster optimisation — 25% improvement in resource utilisation",
+        "Integrated HashiCorp Vault securing 300+ sensitive data points"
+      ]
+    },
+    {
+      "company": "Cognizant Technology Solutions",
+      "title": "Programmer Analyst — Data Engineer",
+      "location": "Pune, India",
+      "duration": "Sep 2020 – Sep 2022",
+      "highlights": [
+        "Built Scala REST API ingestion framework",
+        "Engineered job management system in Scala — 20% operational efficiency improvement",
+        "Built Java cross-environment data comparison tool — 99%+ acceleration in issue resolution",
+        "Led PRTS business logic revamp — 30% system performance improvement",
+        "Reverse engineered 50 data dependencies"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "PiPlex — AI-Powered Pipeline Debugger",
+      "url": "piplex.in",
+      "description": "Production SaaS product ingesting failure logs from Airflow, Spark, and Databricks delivering AI-powered root-cause analysis via RAG + pgvector + Claude",
+      "tech": ["FastAPI", "Redis Streams", "PostgreSQL", "pgvector", "RAG", "Claude API", "React", "Slack", "PagerDuty"]
+    }
+  ],
+  "education": {
+    "degree": "B.Tech in Computer Science and Engineering",
+    "institution": "University of Engineering and Management, Kolkata",
+    "cgpa": "8.95/10",
+    "year": "2016-2020"
+  }
+}
